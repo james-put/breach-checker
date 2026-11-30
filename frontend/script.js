@@ -1,6 +1,5 @@
 
 // Strona i API są pod tym samym adresem - nginx przekazuje /api/ do backendu
-// Strona i API są pod tym samym adresem - nginx przekazuje /api/ do backendu
 const API_URL = "/api/check";
 
 // SHA-1 liczony w przeglądarce - hasło w postaci jawnej nie opuszcza komputera
