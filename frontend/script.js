@@ -1,4 +1,3 @@
-
 // Strona i API są pod tym samym adresem - nginx przekazuje /api/ do backendu
 const API_URL = "/api/check";
 
