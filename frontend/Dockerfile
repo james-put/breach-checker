@@ -7,6 +7,7 @@ RUN htmlhint index.html
 
 # --- Etap 2: obraz końcowy - sam nginx i pliki strony ---
 FROM nginx:alpine
+LABEL org.opencontainers.image.source="https://github.com/<login-github>/breach-checker"
 LABEL maintainer="student.student@student.com"
 LABEL org.opencontainers.image.source="https://github.com/james-put/breach-checker"
 COPY --from=lint /site/ /usr/share/nginx/html/
